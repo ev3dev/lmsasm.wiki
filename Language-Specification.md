@@ -115,7 +115,7 @@ r"/\*.*\*/"
 
 ### *object-declaration*
 
-{ "subcall" | "vmthread" } <*identifier*> "{" { <*local-variable-declaration*> | <*parameter-declaration*> | <*function-call*> | <*label*> } ... "}"
+{ "block" | "subcall" | "vmthread" } <*identifier*> "{" { <*local-variable-declaration*> | <*parameter-declaration*> | <*function-call*> | <*label*> } ... "}"
 
 Note: *parameter-declaration* is only allowed for "subcall"
 
