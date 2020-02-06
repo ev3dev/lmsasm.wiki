@@ -21,6 +21,10 @@
 "(" <*expression*> <*operator*> <*expression*> ")"
 
 
+### *bang-expression*
+"!" <*expression*>
+
+
 ### *comment*
 
 <*multi-line-comment*> | <*single-line-comment*>
@@ -43,7 +47,7 @@ r"[0-9]"+
 
 ### *expression*
 
-<*address-expression*> | <*arithmetic-expression*> | <*handle-expression*> | <*identifier*> | <*numeric-literal*> | <*string-literal*>
+<*address-expression*> | <*arithmetic-expression*> | <*bang-expression*> | <*handle-expression*> | <*identifier*> | <*numeric-literal*> | <*string-literal*>
 
 
 ### *fixed-size-data-type*
@@ -53,7 +57,7 @@ r"[0-9]"+
 
 ### *fixed-size-parameter-type*
 
-"IN_8" | "OUT_8" | "IO_8" | "IN_16" | "OUT_16" | "IO_16" | "IN_32" | "OUT_32" | "IO_32" | "IN_F" | "OUT_F" | "IO_F"
+"IN_8" | "OUT_8" | "IO_8" | "IN_16" | "OUT_16" | "IO_16" | "IN_32" | "OUT_32" | "IO_32" | "IN_F" | "OUT_F" | "IO_F" | "IN_H" | "OUT_H" | "IO_H"
 
 
 ### *float-literal*
